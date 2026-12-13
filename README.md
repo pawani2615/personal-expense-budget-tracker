@@ -17,3 +17,5 @@ A web-based Personal Expense and Budget Tracker built using **Python**, **HTML/C
 3. Run the server file:
    ```bash
    python server.py
+## Live Demo
+🔗 **Live App:** https://personal-expense-budget-tracker-hq06.onrender.com
